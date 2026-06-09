@@ -1,0 +1,26 @@
+[project]
+name = "repo-lens"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "uklm97", email = "86203889+uklm97@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.4.1",
+    "fastapi>=0.136.3",
+    "google-genai>=2.8.0",
+    "httpx>=0.28.1",
+    "loguru>=0.7.3",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.49.0",
+]
+
+[project.scripts]
+repo-lens = "repo_lens.main:main"
+
+[build-system]
+requires = ["uv_build>=0.11.6,<0.12.0"]
+build-backend = "uv_build"
